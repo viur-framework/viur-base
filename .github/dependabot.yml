@@ -1,10 +1,17 @@
 version: 2
 
+# New releases are only proposed after 7 days (default: 3), which leaves time
+# for a compromised release to be detected and pulled before it reaches us.
+# This applies to version updates only, security updates are never delayed.
 updates:
   - package-ecosystem: "uv"
     directory: "/"
     schedule:
       interval: "weekly"
+    cooldown:
+      default-days: 7
+      # our own releases need no waiting period
+      exclude: ["viur-*"]
     groups:
       python:
         update-types: ["minor", "patch"]
@@ -22,6 +29,10 @@ updates:
       - "/sources/site"
     schedule:
       interval: "weekly"
+    cooldown:
+      default-days: 7
+      # our own releases need no waiting period
+      exclude: ["@viur/*"]
     groups:
       npm:
         update-types: ["minor", "patch"]
@@ -36,6 +47,8 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    cooldown:
+      default-days: 7
     groups:
       github-actions:
         patterns: ["*"]
