@@ -8,6 +8,12 @@ updates:
     groups:
       python:
         update-types: ["minor", "patch"]
+      # Security updates ignore the schedule, so they cannot wait for the
+      # weekly run. This at least merges the ones that arrive together into
+      # one PR.
+      python-security:
+        applies-to: security-updates
+        patterns: ["*"]
 
   - package-ecosystem: "npm"
     directories:
@@ -19,6 +25,12 @@ updates:
     groups:
       npm:
         update-types: ["minor", "patch"]
+      # Security updates ignore the schedule and are the only updates that
+      # reach transitive npm packages, so they cannot wait for the weekly run.
+      # This at least merges the ones that arrive together into one PR.
+      npm-security:
+        applies-to: security-updates
+        patterns: ["*"]
 
   - package-ecosystem: "github-actions"
     directory: "/"
