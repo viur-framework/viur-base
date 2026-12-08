@@ -1721,7 +1721,7 @@ dev = [{ name = "viur-cli", specifier = "~=3.1" }]
 
 [[package]]
 name = "viur-cli"
-version = "3.1.1"
+version = "3.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "app-server" },
@@ -1733,9 +1733,9 @@ dependencies = [
     { name = "viur-scriptor-api" },
     { name = "watchdog" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/87/df/6366e10b9cf2dd587700168a87e41170f207ec89fe49de36638be5f7069a/viur_cli-3.1.1.tar.gz", hash = "sha256:cc4a17c201ae58ff735532a7177b6ce73955f71a62861534bc578b3ac9ff74bb", size = 44623, upload-time = "2026-09-18T17:54:15.539Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/4f/ad/41bd5711048922bbab9dea046de5a1afce83b3b951f21ba0af636fb06c04/viur_cli-3.2.0.tar.gz", hash = "sha256:cd1662ccb8183f5e76fd776960bf55f9d1e3fd93d4820e4fbd4447e7df0ff836", size = 76261, upload-time = "2026-12-07T14:07:05.671Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/10/5e/c78129e8cb5b1f7e899d0c60c04d222fca98d8c437d8adb59521105970df/viur_cli-3.1.1-py3-none-any.whl", hash = "sha256:61a72b42246c9b3e1b1dd82c71f817b4f2cc301a96a7ef07d5689baebe3f1a37", size = 46247, upload-time = "2026-09-18T17:54:14.071Z" },
+    { url = "https://files.pythonhosted.org/packages/c2/0b/74f04af53c1e55a15ae6cda8e831333a77a128c05e688e76b06fbaebb901/viur_cli-3.2.0-py3-none-any.whl", hash = "sha256:7e9eccc5396a122ab7b711131f473710321eac22acbef166b555790f4a855aad", size = 55186, upload-time = "2026-12-07T14:07:04.366Z" },
 ]
 
 [[package]]
@@ -1800,16 +1800,16 @@ wheels = [
 
 [[package]]
 name = "viur-toolkit"
-version = "0.8.2"
+version = "0.8.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "deprecated" },
     { name = "requests" },
     { name = "viur-core" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a7/df/e473cea6c154c4749259688e1adb7952ec7b2925f6d67f14c5ec1e4a2437/viur_toolkit-0.8.2.tar.gz", hash = "sha256:79c0a1dba78ca05e32798b067a49e91d54ae0caaba6b58b67be725afd06e9ff2", size = 32566, upload-time = "2026-09-11T11:03:42.602Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/24/e7/c74a4cdf514c23f8700a975f846c2fcd35ca4d1f03167afc3b6edd9ecda2/viur_toolkit-0.8.3.tar.gz", hash = "sha256:a42a943bf961ad2cca3e0c983464e3e4c55b3e7e67cd3aa50162b577c75fa260", size = 33042, upload-time = "2026-12-08T16:25:54.484Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/8a/0a/c83744e0706d730c09146d2bc834fd0c24cc4e825775701a59a33ba7cd82/viur_toolkit-0.8.2-py3-none-any.whl", hash = "sha256:214a80e0557696d6644442f48297eaca99ab599a1f776c529ccc06e5e60cd020", size = 36299, upload-time = "2026-09-11T11:03:41.61Z" },
+    { url = "https://files.pythonhosted.org/packages/ec/9f/7775e785488402310e890912e41592ea152f889316719e68a78c05b573be/viur_toolkit-0.8.3-py3-none-any.whl", hash = "sha256:c50260807ba2402113ed396485cb1c8dddecd883ac47c6d38d0afd1106cace6d", size = 36304, upload-time = "2026-12-08T16:25:53.386Z" },
 ]
 
 [[package]]
