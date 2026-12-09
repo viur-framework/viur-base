@@ -36,6 +36,12 @@ updates:
     groups:
       npm:
         update-types: ["minor", "patch"]
+      # An ungrouped update opens one PR per directory, so a major bump would
+      # arrive as three PRs, none of them complete on its own. This keeps one
+      # PR per dependency, covering all directories.
+      npm-major:
+        update-types: ["major"]
+        group-by: dependency-name
       # Security updates ignore the schedule and are the only updates that
       # reach transitive npm packages, so they cannot wait for the weekly run.
       # This at least merges the ones that arrive together into one PR.
