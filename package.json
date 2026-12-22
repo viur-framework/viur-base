@@ -23,14 +23,14 @@
     "sources/app"
   ],
   "optionalDependencies": {
-    "@rollup/rollup-darwin-arm64": "^4.70.0",
-    "@rollup/rollup-darwin-x64": "^4.70.0"
+    "@rollup/rollup-darwin-arm64": "^4.71.0",
+    "@rollup/rollup-darwin-x64": "^4.71.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@vitest/eslint-plugin": "^1.6.28",
-    "eslint": "^10.16.0",
-    "eslint-config-prettier": "^10.1.9",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-vue": "^10.13.0",
     "globals": "^17.15.0"
